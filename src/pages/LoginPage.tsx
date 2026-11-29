@@ -10,10 +10,10 @@ import { isAgent } from '@/utils/roles'
 
 interface CompteDemo { email: string; password: string; label: string }
 const DEMO_ACCOUNTS: readonly CompteDemo[] = [
-    { email: 'admin@entreprise.mg', password: 'Admin123!', label: 'Administrateur' },
-    { email: 'sophie.martin@entreprise.mg', password: 'Chef123!', label: 'Chef — ministère 05' },
-    { email: 'hanta.rabe@entreprise.mg', password: 'Rh123!', label: 'RH — 05 + L01' },
-    { email: 'jean.rakoto@entreprise.mg', password: 'Agent123!', label: 'Agent — lecture seule' },
+    { email: 'admin@gmail.com', password: 'Admin123!', label: 'Administrateur' },
+    { email: 'sophie.martin@gmail.com', password: 'Chef123!', label: 'Chef — ministère 21' },
+    { email: 'hanta.rabe@gmail.com', password: 'Rh123!', label: 'RH — ministère 21' },
+    { email: 'jean.rakoto@gmail.com', password: 'Agent123!', label: 'Agent — lecture seule' },
 ]
 
 const SHOW_DEMO_ACCOUNTS = import.meta.env.VITE_SHOW_DEMO_ACCOUNTS === 'true'

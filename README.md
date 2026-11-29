@@ -18,11 +18,10 @@ tourner sur **http://localhost:8080**.
 
 | Compte | Mot de passe | Scénario de visibilité |
 |---|---|---|
-| admin@entreprise.mg | Admin123! | ADMIN — voit tout |
-| sophie.martin@entreprise.mg | Chef123! | Chef structurel d'un département — voit son sous-arbre |
-| fidy.rakoto@entreprise.mg | Employe123! | Employé standard — se voit lui-même uniquement |
-| voahangy.rasoamanana@entreprise.mg | Delegue123! | « RH central » — délégation permanente sur le département racine |
-| hanta.rabe@entreprise.mg | Delegue123! | « RH local » — délégation permanente sur une Direction |
+| admin@gmail.com | Admin123! | ADMIN — accès total |
+| sophie.martin@gmail.com | Chef123! | CHEF — ministère 21 ; voit aussi la liste des comptes de son périmètre |
+| hanta.rabe@gmail.com | Rh123! | RH — ministère 21 |
+| jean.rakoto@gmail.com | Agent123! | AGENT — lecture seule (matricule lié à un agent du ministère 21) |
 
 La page de connexion propose un bouton par compte quand `VITE_SHOW_DEMO_ACCOUNTS=true` (activé par `npm run dev`).
 
