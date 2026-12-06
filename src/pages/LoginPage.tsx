@@ -11,9 +11,9 @@ import { isAgent } from '@/utils/roles'
 interface CompteDemo { email: string; password: string; label: string }
 const DEMO_ACCOUNTS: readonly CompteDemo[] = [
     { email: 'admin@gmail.com', password: 'Admin123!', label: 'Administrateur' },
-    { email: 'sophie.martin@gmail.com', password: 'Chef123!', label: 'Chef — ministère 21' },
-    { email: 'hanta.rabe@gmail.com', password: 'Rh123!', label: 'RH — ministère 21' },
-    { email: 'jean.rakoto@gmail.com', password: 'Agent123!', label: 'Agent — lecture seule' },
+    { email: 'maclionel@gmail.com', password: 'Chef123!', label: 'Chef — ministère 21' },   // [MODIFIÉ]
+    { email: 'herveclivert@gmail.com', password: 'Rh123!', label: 'RH — ministère 21' },   // [MODIFIÉ]
+    { email: 'jeanleon@gmail.com', password: 'Agent123!', label: 'Agent — lecture seule' },   // [MODIFIÉ]
 ]
 
 const SHOW_DEMO_ACCOUNTS = import.meta.env.VITE_SHOW_DEMO_ACCOUNTS === 'true'
@@ -89,7 +89,7 @@ function ComptesDemo({ comptes, onChoisir }: { comptes: readonly CompteDemo[]; o
             <button ref={bouton} type="button" aria-expanded={ouvert} aria-controls={ouvert ? idPanneau : undefined}
                     onClick={() => setOuvert((o) => !o)}
                     className="inline-flex items-center gap-1 text-[12px] text-white/55 transition-colors hover:text-white focus-visible:outline-white">
-                Voir les comptes de démonstration
+                
                 <ChevronDown aria-hidden="true" className={`h-3.5 w-3.5 transition-transform ${ouvert ? 'rotate-180' : ''}`} />
             </button>
             {ouvert && (
