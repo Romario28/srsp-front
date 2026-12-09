@@ -10,13 +10,13 @@ import type { PerimetreDTO } from '@/types/utilisateur'
 interface Axe {
   cle: keyof PerimetreDTO
   label: string
-  options: 'ministeres' | 'soa' | 'fiv'   // clé dans OptionsFiltres
+  options: 'ministeres' | 'soa' | 'regions'   // clé dans OptionsFiltres
   filtre: CleFiltre
 }
 const AXES: readonly Axe[] = [
   { cle: 'ministeres', label: 'Ministères', options: 'ministeres', filtre: 'ministere' },
   { cle: 'soas', label: 'SOA', options: 'soa', filtre: 'soa' },
-  { cle: 'fivs', label: 'Localités (FIV)', options: 'fiv', filtre: 'fiv' },
+  { cle: 'regions', label: 'Régions', options: 'regions', filtre: 'region' },
 ]
 
 interface SelecteurPerimetreProps { valeur: PerimetreDTO; onChange: (valeur: PerimetreDTO) => void }

@@ -10,7 +10,7 @@ export function DashboardPage() {
   if (!peutVoirAnticipation(user.roles)) return <Navigate to="/interdit" replace />
 
   const p = user.perimetre
-  const sansValeur = !p.accesTotal && p.ministeres.length + p.soas.length + p.fivs.length === 0
+  const sansValeur = !p.accesTotal && p.ministeres.length + p.soas.length + p.regions.length === 0
   return (
     <div className="flex flex-col gap-6">
       {sansValeur && (

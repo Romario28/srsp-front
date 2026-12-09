@@ -13,7 +13,7 @@ export interface LoginResponse {
 }
 
 /** [NOUVEAU] Miroir de Perimetre.java, tel que renvoyé par /auth/me. */
-export interface PerimetreMe { accesTotal: boolean; ministeres: string[]; soas: string[]; fivs: string[] }
+export interface PerimetreMe { accesTotal: boolean; ministeres: string[]; soas: string[]; regions: string[] }
 
 // Miroir de la Map renvoyée par GET /api/auth/me
 export interface MeResponse {

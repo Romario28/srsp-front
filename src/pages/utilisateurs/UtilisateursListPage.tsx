@@ -22,7 +22,7 @@ function ResumePerimetre({ perimetre, admin }: { perimetre: PerimetreDTO; admin:
   const parties = [
     perimetre.ministeres.length > 0 && `${perimetre.ministeres.length} ministère${perimetre.ministeres.length > 1 ? 's' : ''}`,
     perimetre.soas.length > 0 && `${perimetre.soas.length} SOA`,
-    perimetre.fivs.length > 0 && `${perimetre.fivs.length} localité${perimetre.fivs.length > 1 ? 's' : ''}`,
+    perimetre.regions.length > 0 && `${perimetre.regions.length} région${perimetre.regions.length > 1 ? 's' : ''}`,
   ].filter(Boolean)
   return <span className="text-[#4B4F5A]">{parties.join(' · ')}</span>
 }

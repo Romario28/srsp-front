@@ -1,7 +1,7 @@
 /** Miroir de PerimetreDTO.java : une liste vide = pas de restriction sur cet axe. */
-export interface PerimetreDTO { ministeres: string[]; soas: string[]; fivs: string[] }
-export const PERIMETRE_VIDE: PerimetreDTO = { ministeres: [], soas: [], fivs: [] }
-export const perimetreVide = (p: PerimetreDTO) => p.ministeres.length + p.soas.length + p.fivs.length === 0
+export interface PerimetreDTO { ministeres: string[]; soas: string[]; regions: string[] }
+export const PERIMETRE_VIDE: PerimetreDTO = { ministeres: [], soas: [], regions: [] }
+export const perimetreVide = (p: PerimetreDTO) => p.ministeres.length + p.soas.length + p.regions.length === 0
 
 /** Miroir de AgentLieDTO.java. trouve = false : matricule saisi, agent absent de la base. */
 export interface AgentLieDTO {

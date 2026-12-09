@@ -2,7 +2,7 @@
  * Quatre profils, un seul par compte :
  *  - ROLE_ADMIN : accès total.
  *  - ROLE_CHEF : comme RH, plus la liste des comptes RH et Agent de son périmètre.
- *  - ROLE_RH : anticipation, limitée à son périmètre (ministère, SOA, localité).
+ *  - ROLE_RH : anticipation, limitée à son périmètre (ministère, SOA, région).
  *  - ROLE_AGENT : son propre espace uniquement.
  * Le rôle ne donne jamais accès à un agent par lui-même : le périmètre (RH, Chef) ou le lien matricule (Agent) décide.
  */

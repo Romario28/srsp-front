@@ -12,7 +12,7 @@ import { roleLabel } from '@/utils/roles'
 import { perimetreVide, type UtilisateurDetailDTO } from '@/types/utilisateur'
 import { EncartAgentLie } from './EncartAgentLie'
 
-const DIMENSIONS = [['Ministères', 'ministeres'], ['SOA', 'soas'], ['Localités (FIV)', 'fivs']] as const
+const DIMENSIONS = [['Ministères', 'ministeres'], ['SOA', 'soas'], ['Régions', 'regions']] as const
 
 function Ligne({ label, children }: { label: string; children: ReactNode }) {
   return <><dt className="text-[#6B7180]">{label}</dt><dd className="min-w-0 text-ink">{children}</dd></>
